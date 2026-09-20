@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>FPS Aim Trainer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="hud">
+        <div class="stat">
+            <span>Hits</span>
+            <strong id="hits">0</strong>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="stat">
+            <span>Miss</span>
+            <strong id="miss">0</strong>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="stat">
+            <span class="label">Accuracy</span>
+            <strong><span id="accuracy">100</span>%</strong>
+        </div>
+    </div>
+
+    <div id="hint">
+        Press <b>R</b> to Restart
+    </div>
+
+    <div id="game">
+
+        <div id="crosshair">
+            <div class="h"></div>
+            <div class="v"></div>
+        </div>
+
+        <div id="target"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
